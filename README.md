@@ -44,7 +44,6 @@ python app.py
 
 
 3. Tunggu status aplikasi menjadi *"Siap", lalu ketik teks dan klik **Terjemahkan*.
-
 Untuk melatih ulang model: python train.py.
 
 ## Catatan
